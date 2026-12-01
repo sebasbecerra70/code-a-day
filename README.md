@@ -76,4 +76,5 @@ Entries are written and tested in batches, then queued in [`upcoming/`](upcoming
 | 2026-11-28 | Sudoku solver (backtracking + MRV) | Python | [python/2026-11-28-sudoku-solver](python/2026-11-28-sudoku-solver) |
 | 2026-11-29 | Retry with exponential backoff and jitter | TypeScript | [typescript/2026-11-29-retry-with-exponential-backoff](typescript/2026-11-29-retry-with-exponential-backoff) |
 | 2026-11-30 | Visitor pattern (expression AST: eval, print, derivative) | Java | [java/2026-11-30-visitor-pattern-expression-ast](java/2026-11-30-visitor-pattern-expression-ast) |
+| 2026-12-01 | Largest rectangle in a histogram (and maximal rectangle) | C++ | [cpp/2026-12-01-largest-rectangle-histogram](cpp/2026-12-01-largest-rectangle-histogram) |
 <!-- INDEX:END -->
