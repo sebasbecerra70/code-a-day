@@ -80,4 +80,5 @@ Entries are written and tested in batches, then queued in [`upcoming/`](upcoming
 | 2026-12-02 | Huffman coding (encode and decode) | Python | [python/2026-12-02-huffman-coding](python/2026-12-02-huffman-coding) |
 | 2026-12-03 | Line diff via longest common subsequence | TypeScript | [typescript/2026-12-03-line-diff-lcs](typescript/2026-12-03-line-diff-lcs) |
 | 2026-12-04 | Concurrent bank transfers (deadlock-free lock ordering) | Java | [java/2026-12-04-concurrent-bank-transfers](java/2026-12-04-concurrent-bank-transfers) |
+| 2026-12-05 | Trapping rain water (two pointers, stack, and 2D heap) | C++ | [cpp/2026-12-05-trapping-rain-water](cpp/2026-12-05-trapping-rain-water) |
 <!-- INDEX:END -->
