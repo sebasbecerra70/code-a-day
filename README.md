@@ -85,4 +85,5 @@ Entries are written and tested in batches, then queued in [`upcoming/`](upcoming
 | 2026-12-07 | URL router (trie with params and wildcards) | TypeScript | [typescript/2026-12-07-url-router-matcher](typescript/2026-12-07-url-router-matcher) |
 | 2026-12-08 | Parking lot (object-oriented design) | Java | [java/2026-12-08-parking-lot-ood](java/2026-12-08-parking-lot-ood) |
 | 2026-12-09 | Median of two sorted arrays (binary search on partition) | C++ | [cpp/2026-12-09-median-of-two-sorted-arrays](cpp/2026-12-09-median-of-two-sorted-arrays) |
+| 2026-12-10 | Matrix spiral order and in-place rotation | Python | [python/2026-12-10-matrix-spiral-and-rotate](python/2026-12-10-matrix-spiral-and-rotate) |
 <!-- INDEX:END -->
