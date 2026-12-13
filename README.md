@@ -88,4 +88,5 @@ Entries are written and tested in batches, then queued in [`upcoming/`](upcoming
 | 2026-12-10 | Matrix spiral order and in-place rotation | Python | [python/2026-12-10-matrix-spiral-and-rotate](python/2026-12-10-matrix-spiral-and-rotate) |
 | 2026-12-11 | A* pathfinding on a grid | TypeScript | [typescript/2026-12-11-a-star-pathfinding](typescript/2026-12-11-a-star-pathfinding) |
 | 2026-12-12 | Elevator scheduler (LOOK algorithm + dispatcher) | Java | [java/2026-12-12-elevator-scheduler-ood](java/2026-12-12-elevator-scheduler-ood) |
+| 2026-12-13 | Rotate an array in place (reversal and cycle methods) | C++ | [cpp/2026-12-13-rotate-array-in-place](cpp/2026-12-13-rotate-array-in-place) |
 <!-- INDEX:END -->
