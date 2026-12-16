@@ -91,4 +91,5 @@ Entries are written and tested in batches, then queued in [`upcoming/`](upcoming
 | 2026-12-13 | Rotate an array in place (reversal and cycle methods) | C++ | [cpp/2026-12-13-rotate-array-in-place](cpp/2026-12-13-rotate-array-in-place) |
 | 2026-12-14 | 3Sum with two pointers | Python | [python/2026-12-14-three-sum-two-pointers](python/2026-12-14-three-sum-two-pointers) |
 | 2026-12-15 | Min stack and max queue (O(1) extremes) | TypeScript | [typescript/2026-12-15-min-stack-and-max-queue](typescript/2026-12-15-min-stack-and-max-queue) |
+| 2026-12-16 | Vending machine (State pattern + change making) | Java | [java/2026-12-16-vending-machine-state-pattern](java/2026-12-16-vending-machine-state-pattern) |
 <!-- INDEX:END -->
