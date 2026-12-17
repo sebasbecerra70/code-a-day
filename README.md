@@ -92,4 +92,5 @@ Entries are written and tested in batches, then queued in [`upcoming/`](upcoming
 | 2026-12-14 | 3Sum with two pointers | Python | [python/2026-12-14-three-sum-two-pointers](python/2026-12-14-three-sum-two-pointers) |
 | 2026-12-15 | Min stack and max queue (O(1) extremes) | TypeScript | [typescript/2026-12-15-min-stack-and-max-queue](typescript/2026-12-15-min-stack-and-max-queue) |
 | 2026-12-16 | Vending machine (State pattern + change making) | Java | [java/2026-12-16-vending-machine-state-pattern](java/2026-12-16-vending-machine-state-pattern) |
+| 2026-12-17 | Kadane's algorithm (maximum subarray sum) | C++ | [cpp/2026-12-17-kadane-max-subarray](cpp/2026-12-17-kadane-max-subarray) |
 <!-- INDEX:END -->
