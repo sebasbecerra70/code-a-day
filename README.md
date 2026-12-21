@@ -96,4 +96,5 @@ Entries are written and tested in batches, then queued in [`upcoming/`](upcoming
 | 2026-12-18 | Reservoir sampling (uniform and weighted) | Python | [python/2026-12-18-reservoir-sampling](python/2026-12-18-reservoir-sampling) |
 | 2026-12-19 | Circular buffer (ring buffer) | TypeScript | [typescript/2026-12-19-circular-buffer](typescript/2026-12-19-circular-buffer) |
 | 2026-12-20 | Library management system (object-oriented design) | Java | [java/2026-12-20-library-system-ood](java/2026-12-20-library-system-ood) |
+| 2026-12-21 | Dutch national flag (three-way partition) | C++ | [cpp/2026-12-21-dutch-national-flag](cpp/2026-12-21-dutch-national-flag) |
 <!-- INDEX:END -->
