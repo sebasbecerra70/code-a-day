@@ -98,4 +98,5 @@ Entries are written and tested in batches, then queued in [`upcoming/`](upcoming
 | 2026-12-20 | Library management system (object-oriented design) | Java | [java/2026-12-20-library-system-ood](java/2026-12-20-library-system-ood) |
 | 2026-12-21 | Dutch national flag (three-way partition) | C++ | [cpp/2026-12-21-dutch-national-flag](cpp/2026-12-21-dutch-national-flag) |
 | 2026-12-22 | Shunting-yard expression evaluator | Python | [python/2026-12-22-shunting-yard-evaluator](python/2026-12-22-shunting-yard-evaluator) |
+| 2026-12-23 | Generic indexed priority queue (update and remove) | TypeScript | [typescript/2026-12-23-generic-priority-queue](typescript/2026-12-23-generic-priority-queue) |
 <!-- INDEX:END -->
