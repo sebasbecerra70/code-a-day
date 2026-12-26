@@ -101,4 +101,5 @@ Entries are written and tested in batches, then queued in [`upcoming/`](upcoming
 | 2026-12-23 | Generic indexed priority queue (update and remove) | TypeScript | [typescript/2026-12-23-generic-priority-queue](typescript/2026-12-23-generic-priority-queue) |
 | 2026-12-24 | Matrix chain multiplication (interval DP) | Java | [java/2026-12-24-matrix-chain-multiplication](java/2026-12-24-matrix-chain-multiplication) |
 | 2026-12-25 | Lowest common ancestor (binary lifting) | C++ | [cpp/2026-12-25-lca-binary-lifting](cpp/2026-12-25-lca-binary-lifting) |
+| 2026-12-26 | Bellman-Ford (negative weights and cycle detection) | Python | [python/2026-12-26-bellman-ford](python/2026-12-26-bellman-ford) |
 <!-- INDEX:END -->
