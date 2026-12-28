@@ -103,4 +103,5 @@ Entries are written and tested in batches, then queued in [`upcoming/`](upcoming
 | 2026-12-25 | Lowest common ancestor (binary lifting) | C++ | [cpp/2026-12-25-lca-binary-lifting](cpp/2026-12-25-lca-binary-lifting) |
 | 2026-12-26 | Bellman-Ford (negative weights and cycle detection) | Python | [python/2026-12-26-bellman-ford](python/2026-12-26-bellman-ford) |
 | 2026-12-27 | K-way merge (min-heap over sorted sources) | TypeScript | [typescript/2026-12-27-k-way-merge](typescript/2026-12-27-k-way-merge) |
+| 2026-12-28 | Longest common subsequence (DP + reconstruction) | Java | [java/2026-12-28-longest-common-subsequence](java/2026-12-28-longest-common-subsequence) |
 <!-- INDEX:END -->
