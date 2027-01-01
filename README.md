@@ -107,4 +107,5 @@ Entries are written and tested in batches, then queued in [`upcoming/`](upcoming
 | 2026-12-29 | Topological sort (DFS with cycle detection) | C++ | [cpp/2026-12-29-topological-sort-dfs](cpp/2026-12-29-topological-sort-dfs) |
 | 2026-12-30 | Floyd-Warshall all-pairs shortest paths | Python | [python/2026-12-30-floyd-warshall](python/2026-12-30-floyd-warshall) |
 | 2026-12-31 | Schema validator with inferred static types | TypeScript | [typescript/2026-12-31-schema-validator](typescript/2026-12-31-schema-validator) |
+| 2027-01-01 | Word break (DP + all segmentations) | Java | [java/2027-01-01-word-break](java/2027-01-01-word-break) |
 <!-- INDEX:END -->
